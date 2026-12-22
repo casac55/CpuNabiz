@@ -1,0 +1,6 @@
+# Local runtime history & user data (never commit personal stats)
+data/
+*.json
+*.log
+*.tmp
+*.user
